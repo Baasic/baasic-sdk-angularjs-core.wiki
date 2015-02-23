@@ -1,0 +1,51 @@
+# baasicUriTemplateService
+
+
+
+
+
+* * *
+
+### baasicUriTemplateService.parse() 
+
+Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/rfc6570) specifications. For more information please visit the project [github](https://github.com/Baasic/uritemplate-js) page.
+
+
+**Example**:
+```js
+baasicUriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+```
+
+
+### baasicUriTemplateService.constructTemplateUrl() 
+
+Constructs template Url based on given arguments.
+
+
+**Example**:
+```js
+baasicUriTemplateService.constructTemplateUrl({
+  templateText : UriTemplate.parse("route/{searchTerm}/{rpp}/{page}/{sort}"),
+  defaultUrl : "route"
+}, {
+  search : "searchTerm",
+  pageNumber : 1,
+  pageSize : 10,
+  orderBy : "field",
+  orderDirection : "desc"
+});			
+```
+
+
+
+* * *
+
+*(c) 2015 Mono-Software*
+
+**Author:** Mono-Software
+
+**License:** MIT 
+
+**Overview:** Uri template service.
+
+
