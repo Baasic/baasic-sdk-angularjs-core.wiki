@@ -13,7 +13,7 @@ Returns a list of app applications.
 
 **Example**:
 ```js
-baasicLoginRouteService.all();               
+baasicApp.all();               
 ```
 
 
@@ -24,7 +24,7 @@ Returns a specified application reference.
 
 **Example**:
 ```js
-baasicLoginRouteService.get("apiKey");               
+baasicApp.get("apiKey");               
 ```
 
 

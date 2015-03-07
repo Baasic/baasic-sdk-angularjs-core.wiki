@@ -8,12 +8,12 @@
 
 ### baasicLookupRouteService.get() 
 
-Parses get article rating route which can be expanded with additional options. Supported items are: - `embed` - Comma separated list of resources to be contained within the current representation.
+Parses get route which can be expanded with additional options. Supported items are: - `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:
 ```js
-baasicLoginRouteService.get.expand({});               
+baasicLookupRouteService.get.expand({});               
 ```
 
 
@@ -24,7 +24,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-uriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicLookupRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
 ```
 
 
