@@ -1,6 +1,6 @@
 # baasicLookupService
 
-
+Baasic Lookup Service provides an easy way to consume Baasic Lookup REST API.
 
 
 
@@ -31,7 +31,4 @@ baasicLookupService.get()
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Lookup service.
-
 

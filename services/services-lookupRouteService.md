@@ -1,6 +1,6 @@
 # baasicLookupRouteService
 
-
+Baasic Lookup Route Service provides Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](https://github.com/Baasic/uritemplate-js) by providing it with an object that contains URI parameters. `baasicLookupService` uses `baasicLookupRouteService` to obtain a part of needed routes while the other part is obtained through HAL. Route services by convention use the same function names as their corresponding services.
 
 
 
@@ -36,7 +36,4 @@ baasicLookupRouteService.parse("route/{?embed,fields,options}").expand({embed: "
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Lookup route service.
-
 

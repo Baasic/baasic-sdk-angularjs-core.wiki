@@ -1,6 +1,6 @@
 # baasicApp
 
-
+`baasicApp` service is used to manage Baasic application instances. Multiple AngularJS application instances can be created and coexist at the same time (each will communicate with its corresponding Baasic application).
 
 
 
@@ -36,7 +36,4 @@ baasicApp.get("apiKey");
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** App service.
-
 

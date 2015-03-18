@@ -1,6 +1,6 @@
 # baasicApiService
 
-
+This service is used to perform low level model or option transformations before they are sent to the Baasic back-end.
 
 
 
@@ -69,7 +69,4 @@ baasicApiService.removeParams(object);
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Api Service.
-
 
