@@ -1,10 +1,12 @@
 ## SDK Documentation
-* [Baasic App. Settings SDK Documentation](#tba)
-* [Baasic Articles SDK Documentation](#tba)
-* [Baasic Key Value SDK Documentation](#tba)
-* [Baasic Membership SDK Documentation](#tba)
-* [Baasic Security SDK Documentation](#tba)
-* [Baasic Value Set SDK Documentation](#tba)
+* [Baasic App. Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
+* [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
+* [Baasic Dynamic Resource SDK Documentation](../../../baasic-sdk-angularjs-dynamic-resource/wiki)
+* [Baasic Key Value SDK Documentation](../../../baasic-sdk-angularjs-key-value/wiki)
+* [Baasic Membership SDK Documentation](../../../baasic-sdk-angularjs-membership/wiki)
+* [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
+* [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
+
 
 ### Baasic Module Architecture
 
