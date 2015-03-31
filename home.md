@@ -1,4 +1,8 @@
-## SDK Documentation
+### Baasic Module Architecture
+
+To get a better understanding of Baasic AngularJS services bellow are the details of the main architecture to which all the library services conform to.
+
+### SDK Documentation
 * [Baasic App. Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
 * [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
 * [Baasic Dynamic Resource SDK Documentation](../../../baasic-sdk-angularjs-dynamic-resource/wiki)
@@ -7,21 +11,16 @@
 * [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
 * [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
 
-
-### Baasic Module Architecture
-
-To get a better understanding of Baasic AngularJS services bellow are the details of the main architecture to which all the library services conform to.
-
-##### Core Services
+#### Core Services
 
 * __baasicApp__ service is used to manage Baasic application instances. Multiple AngularJS application instances can be created and coexist at the same time (each will communicate with its corresponding Baasic application)
     *  create an application
     ```javascript
     module.controller("MyCtrl", ["baasicApp",
         function MyCtrl(baasicApp) {
-            var app = baasicApp.create("my-app-identifier", {
+            var app = baasicApp.create("<api-key>", {
                 apiRootUrl: "api.baasic.com",
-                apiVersion: "v1"
+                apiVersion: "<version>"
             });
         }]);
     ```
@@ -68,7 +67,7 @@ To get a better understanding of Baasic AngularJS services bellow are the detail
 Baasic constants contain values such as _id_ property name and _model_ property name parameters that can be used in case manual model or option transformation is needed.
 
 
-##### Route Services
+#### Route Services
 
 * every service has a route service used to wrap REST service URL discovery
 * route service parses the REST service URL and prepares the URL for expansion
@@ -81,7 +80,7 @@ Baasic constants contain values such as _id_ property name and _model_ property 
         * `searchQuery` - used to build simple filters or complex queries (read more about Baasic Query Language in Baasic User Manual)
         * `page` - used to define the current page
         * `rpp` - used to define the number of resources per page
-        * `sort` - used to define sorting expression applied to the returned resources. Sorting expressions use the following format: `fieldName|asc`, `field1Name|asc,field2Name|desc`
+        * `sort` - used to define sorting expression applied to the returned resources. Sorting expressions use the following format: `field1Name|asc,field2Name|desc`
         * `embed` - used to embed additional resources
         * `fields` - used to define the list of fields returned by the service  
     * `get` route supports the following parameters:
@@ -90,14 +89,13 @@ Baasic constants contain values such as _id_ property name and _model_ property 
     * `create` route in most cases has no parameters
 * `parse` is an utility method used to parse custom URIs (_Note: parse will not return a route_)
 
-##### Module Services
+#### Module Services
 
 * Baasic module services are built on top of AngularJS services
 * module services depend upon route services as they are used for REST service URL discovery (Note: every service exposes route service through the _routeService_ property)
 * every service has the `find`, `get`, `create`, `update` and `remove` functions used to communicate with the Baasic back-end
-* all services accept _data_ object as a function parameter
 
-##### HAL links
+#### HAL links
 
 Resources returned from Baasic are by default in HAL format and they look similar to this:
 ```javascript
@@ -106,22 +104,22 @@ Resources returned from Baasic are by default in HAL format and they look simila
     "value": "your-value",
     "dateCreated": "2015-01-01T14:24:56.795849Z",
     "dateUpdated": "2015-01-01T14:24:56.795849Z",
-    "id": "4f788120-7cf8-44e1-bf81-a33e012c94ee",
+    "id": "4MKkskdd1213mmkk",
     "_links": {
         "self": {
-            "href": "http://api.baasic.local/v1/your-app-id/key-values/your-key",
+            "href": "http://api.baasic.local/<version>/your-app-id/key-values/your-key",
             "templated": false
         },
         "post": {
-            "href": "http://api.baasic.local/v1/your-app-id/key-values",
+            "href": "http://api.baasic.local/<version>/your-app-id/key-values",
             "templated": false
         },
         "put": {
-            "href": "http://api.baasic.local/v1/your-app-id/key-values/your-key",
+            "href": "http://api.baasic.local/<version>/your-app-id/key-values/your-key",
             "templated": false
         },
         "delete": {
-            "href": "http://api.baasic.local/v1/your-app-id/key-values/your-key",
+            "href": "http://api.baasic.local/<version>/your-app-id/key-values/your-key",
             "templated": false
         }
     },
@@ -148,7 +146,7 @@ update: function (data) {
 ```
 
 
-##### Extending models
+#### Extending models
 
 Baasic built-in models can be extended with custom properties by simply setting property values.
 

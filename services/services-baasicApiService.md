@@ -24,7 +24,7 @@ Parses specified key parameters; initial object can be expanded with additional 
 
 **Example**:
 ```js
-baasicApiService.getParams(("value", {additionalOptions: "option"}, "propertyName"));               
+baasicApiService.getParams(("<value>", {additionalOptions: "<option>"}, "<property-name>"));
 ```
 
 

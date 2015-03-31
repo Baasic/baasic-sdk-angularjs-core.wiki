@@ -24,7 +24,7 @@ Returns a specified application reference.
 
 **Example**:
 ```js
-baasicApp.get("apiKey");               
+baasicApp.get("<api-key>");               
 ```
 
 
