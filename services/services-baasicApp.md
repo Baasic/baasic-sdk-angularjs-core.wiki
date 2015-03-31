@@ -6,9 +6,23 @@
 
 * * *
 
+### baasicApp.create() 
+
+Create an application.
+
+
+**Example**:
+```js
+var app = baasicApp.create("<api-key>", {
+    apiRootUrl : "api.baasic.com",
+    apiVersion : "<version>" // for beta please use "beta" as a desired version
+});      
+```
+
+
 ### baasicApp.all() 
 
-Returns a list of app applications.
+Returns a list of all applications.
 
 
 **Example**:
@@ -19,7 +33,7 @@ baasicApp.all();
 
 ### baasicApp.get() 
 
-Returns a specified application reference.
+Returns a specified application.
 
 
 **Example**:

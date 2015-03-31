@@ -8,7 +8,7 @@ Baasic Lookup Service provides an easy way to consume Baasic Lookup REST API.
 
 ### baasicLookupService.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns the lookup resource.
+Returns a promise that is resolved once the get action has been performed. Success response returns the lookup resources.
 
 
 **Example**:

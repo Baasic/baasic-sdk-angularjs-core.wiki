@@ -30,7 +30,7 @@ baasicApiService.getParams(("<value>", {additionalOptions: "<option>"}, "<proper
 
 ### baasicApiService.createParams() 
 
-Transforms an object so that it can be safely expanded with additional properties.
+Performs create resource transforms on an object so that it can be safely expanded with additional properties.
 
 
 **Example**:
@@ -41,7 +41,7 @@ baasicApiService.createParams(object);
 
 ### baasicApiService.updateParams() 
 
-Transforms an object so that it can be safely expanded with additional properties.
+Performs update resource transforms on transforms an object so that it can be safely expanded with additional properties.
 
 
 **Example**:
@@ -52,7 +52,7 @@ baasicApiService.updateParams(object);
 
 ### baasicApiService.removeParams() 
 
-Transforms an object so that it can be safely expanded with additional properties.
+Performs remove resource transforms on transforms an object so that it can be safely expanded with additional properties.
 
 
 **Example**:
