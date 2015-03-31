@@ -11,7 +11,7 @@ To get a better understanding of Baasic AngularJS services bellow are the detail
 * [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
 * [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
 
-#### Core Services
+### Core Services
 
 * __baasicApp__ service is used to manage Baasic application instances. Multiple AngularJS application instances can be created and coexist at the same time (each will communicate with its corresponding Baasic application)
 
@@ -33,7 +33,7 @@ To get a better understanding of Baasic AngularJS services bellow are the detail
 
 	Baasic constants contain values such as _id_ property name and _model_ property name parameters that can be used in case manual model or option transformation is needed.
 
-#### HAL links
+### HAL links
 
 Resources returned from Baasic are by default in HAL format and they look similar to this:
 ```javascript
@@ -84,7 +84,7 @@ update: function (data) {
 ```
 
 
-#### Extending models
+### Extending models
 
 Baasic built-in models can be extended with custom properties by simply setting property values.
 
