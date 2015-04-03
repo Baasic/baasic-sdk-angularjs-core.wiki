@@ -13,9 +13,9 @@ Create an application.
 
 **Example**:
 ```js
-var app = baasicApp.create("<api-key>", {
-    apiRootUrl : "api.baasic.com",
-    apiVersion : "<version>" // for beta please use "beta" as a desired version
+var app = baasicApp.create('<api-key>', {
+    apiRootUrl : 'api.baasic.com',
+    apiVersion : '<version>' // for beta please use "beta" as a desired version
 });      
 ```
 
@@ -38,12 +38,14 @@ Returns a specified application.
 
 **Example**:
 ```js
-baasicApp.get("<api-key>");               
+baasicApp.get('<api-key>');               
 ```
 
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 

@@ -13,7 +13,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicUriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
+baasicUriTemplateService.parse('route/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
 ```
 
 
@@ -25,20 +25,22 @@ Constructs template Url based on given arguments.
 **Example**:
 ```js
 baasicUriTemplateService.constructTemplateUrl({
-  templateText : UriTemplate.parse("route/{searchTerm}/{rpp}/{page}/{sort}"),
-  defaultUrl : "route"
+  templateText : UriTemplate.parse('route/{searchTerm}/{rpp}/{page}/{sort}'),
+  defaultUrl : 'route'
 }, {
-  search : "<search-phrase>",
+  search : '<search-phrase>',
   pageNumber : 1,
   pageSize : 10,
-  orderBy : "<field>",
-  orderDirection : "<asc|desc>"
+  orderBy : '<field>',
+  orderDirection : '<asc|desc>'
 });			
 ```
 
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 
