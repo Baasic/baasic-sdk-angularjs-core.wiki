@@ -13,7 +13,7 @@ Parses Baasic Api pagination, sorting and search parameters.
 
 **Example**:
 ```js
-baasicApiService.findParams({pageNumber:1, pageSize:100});               
+baasicApiService.findParams({pageNumber:1, pageSize:10});               
 ```
 
 
