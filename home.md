@@ -13,7 +13,7 @@ To get a better understanding of Baasic AngularJS services bellow are the detail
 
 ### Core Services
 
-* __baasicApp__ service is used to manage Baasic application instances. Multiple AngularJS application instances can be created and coexist at the same time (each will communicate with its corresponding Baasic application)
+* __baasicApp__ service is used to manage Baasic application instances. Multiple AngularJS application instances can be created and coexist at the same time (each will communicate with its corresponding Baasic application).
 
 	For more information please visit the [baasicApp](services-baasicApp) documentation.
 
