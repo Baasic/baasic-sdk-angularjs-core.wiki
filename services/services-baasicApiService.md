@@ -13,7 +13,10 @@ Parses Baasic Api pagination, sorting and search parameters.
 
 **Example**:
 ```js
-baasicApiService.findParams({pageNumber:1, pageSize:10});               
+baasicApiService.findParams({
+    pageNumber:1, 
+    pageSize:10
+});               
 ```
 
 
@@ -24,7 +27,11 @@ Parses specified key parameters; initial object can be expanded with additional 
 
 **Example**:
 ```js
-baasicApiService.getParams(('<value>', {additionalOptions: '<option>'}, '<property-name>'));
+baasicApiService.getParams((
+    '<value>', 
+    {additionalOptions: '<option>'}, 
+    '<property-name>'
+));
 ```
 
 
@@ -35,7 +42,7 @@ Performs create resource transforms on an object so that it can be safely expand
 
 **Example**:
 ```js
-baasicApiService.createParams(object);               
+baasicApiService.createParams({});               
 ```
 
 
@@ -46,7 +53,7 @@ Performs update resource transforms on transforms an object so that it can be sa
 
 **Example**:
 ```js
-baasicApiService.updateParams(object);               
+baasicApiService.updateParams({});               
 ```
 
 
@@ -57,7 +64,7 @@ Performs remove resource transforms on transforms an object so that it can be sa
 
 **Example**:
 ```js
-baasicApiService.removeParams(object);               
+baasicApiService.removeParams({});               
 ```
 
 
