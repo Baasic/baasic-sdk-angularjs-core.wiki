@@ -3,13 +3,13 @@
 To get a better understanding of Baasic AngularJS services bellow are the details of the main architecture to which all the library services conform to.
 
 ### SDK Documentation
-* [Baasic App. Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
+* [Baasic Application Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
+* [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
+* [Baasic Membership SDK Documentation](../../../baasic-sdk-angularjs-membership/wiki)
+* [Baasic Key Value SDK Documentation](../../../baasic-sdk-angularjs-key-value/wiki)
+* [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
 * [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
 * [Baasic Dynamic Resource SDK Documentation](../../../baasic-sdk-angularjs-dynamic-resource/wiki)
-* [Baasic Key Value SDK Documentation](../../../baasic-sdk-angularjs-key-value/wiki)
-* [Baasic Membership SDK Documentation](../../../baasic-sdk-angularjs-membership/wiki)
-* [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
-* [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
 
 ### Core Services
 
@@ -65,14 +65,14 @@ Resources returned from Baasic are by default in HAL format and they look simila
 }
 ```
 
-**Note**: The preferred way of accessing Bassic back-end is through use of AngularJS SDK services. For manual access to the back-end URL's you can use this (or similar) code:
+**Note**: The preferred way of accessing Bassic back-end is through use of HAL URIs. For manual access to the HAL URIs you can use this (or similar) code:
 
 ```javascript
 data.links('put').href
 data.links('delete').href
 ```
 
-You can for example also create your own `update` function by using Baasic core services:
+For example, you can also create your own `update` function by using Baasic core services:
 
 ```javascript
 update: function (data) {
