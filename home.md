@@ -3,12 +3,12 @@
 To get a better understanding of Baasic AngularJS services bellow are the details of the main architecture to which all the library services conform to.
 
 ### SDK Documentation
-* [Baasic Application Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
-* [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
-* [Baasic Membership SDK Documentation](../../../baasic-sdk-angularjs-membership/wiki)
-* [Baasic Key Value SDK Documentation](../../../baasic-sdk-angularjs-key-value/wiki)
-* [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
-* [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
+* [Baasic Application Settings SDK Documentation](../../baasic-sdk-angularjs-app-settings/wiki)
+* [Baasic Security SDK Documentation](../../baasic-sdk-angularjs-security/wiki)
+* [Baasic Membership SDK Documentation](../../baasic-sdk-angularjs-membership/wiki)
+* [Baasic Key Value SDK Documentation](../../baasic-sdk-angularjs-key-value/wiki)
+* [Baasic Value Set SDK Documentation](../../baasic-sdk-angularjs-value-set/wiki)
+* [Baasic Articles SDK Documentation](../../baasic-sdk-angularjs-articles/wiki)
 * [Baasic Dynamic Resource SDK Documentation](../../../baasic-sdk-angularjs-dynamic-resource/wiki)
 
 ### Core Services
