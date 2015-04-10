@@ -9,7 +9,7 @@ To get a better understanding of Baasic AngularJS services bellow are the detail
 * [Baasic Key Value SDK Documentation](../../baasic-sdk-angularjs-key-value/wiki)
 * [Baasic Value Set SDK Documentation](../../baasic-sdk-angularjs-value-set/wiki)
 * [Baasic Articles SDK Documentation](../../baasic-sdk-angularjs-articles/wiki)
-* [Baasic Dynamic Resource SDK Documentation](../../../baasic-sdk-angularjs-dynamic-resource/wiki)
+* [Baasic Dynamic Resource SDK Documentation](../../baasic-sdk-angularjs-dynamic-resource/wiki)
 
 ### Core Services
 
