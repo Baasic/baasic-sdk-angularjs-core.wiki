@@ -1,6 +1,7 @@
 **Baasic Core Navigation**
 
- * [Home](Home)
+ * [Home](home)
+ * [_Footer](_Footer)
  * [baasicApi.moduleDefinition](baasicApi.moduleDefinition)
 
 * services
