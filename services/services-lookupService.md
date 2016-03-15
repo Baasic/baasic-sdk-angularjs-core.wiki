@@ -1,6 +1,6 @@
 # baasicLookupService
 
-Baasic Lookup Service provides an easy way to consume Baasic Lookup REST API end-points. In order to obtain a needed routes `baasicLookupService` uses `baasicLookupRouteService`.
+Baasic Lookup Service provides an easy way to consume Baasic Lookup REST API end-points. In order to obtain needed routes `baasicLookupService` uses `baasicLookupRouteService`.
 
 
 
